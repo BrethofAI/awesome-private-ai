@@ -1,18 +1,18 @@
 # awesome-private-ai
 
-> A curated list of AI tools that protect data sovereignty through architecture, ranging from on-device processing to cryptographically isolated hosted services.
+> A curated list of AI tools that protect data sovereignty through architecture, ranging from on-device applications to self-hosted servers and cryptographically isolated services.
 
-The project is a static markdown list maintained by Brethof AI, organized into four privacy levels from on-device to no-retention cloud services. It includes entries for open-weights models and privacy auditing tools, with specific notes on telemetry defaults and how to disable them.
+The project is a static documentation list maintained by Brethof AI. It categorizes tools into four privacy levels based on data control, from local execution to no-retention cloud services. Each entry includes metadata on source availability, cost, and specific telemetry settings.
 
 ## Docs
 
-- [awesome-private-ai](https://raw.githubusercontent.com/BrethofAI/awesome-private-ai/main/README.md): Privacy-focused AI tools categorized by data sovereignty, distinguishing local from private architectures.
+- [awesome-private-ai](https://raw.githubusercontent.com/BrethofAI/awesome-private-ai/main/README.md): The project's purpose, its distinction from local AI, and the four-tier privacy ladder used to rank tools.
 - [Why this list exists — and how it differs from awesome-local-ai](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#why-this-list-exists--and-how-it-differs-from-awesome-local-ai): Distinction between local and private tools, plus the four-rung privacy ladder and listing criteria.
 - [Legend](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#legend): Icon legend for deployment, source, audit, cost, region, and recency status.
-- [Level 1 — On Your Device](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#level-1--on-your-device): On-device AI tools where data never leaves the machine, including Brethof Voice Pro and Jan.
-- [Level 2 — On Your Server](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#level-2--on-your-server): Self-hosted AI tools where you control the stack, including Anything LLM and Immich.
-- [Level 3 — Can't See, Provably](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#level-3--cant-see-provably): Hosted AI tools using cryptography to provably prevent operator access, like Confer and Maple.
-- [Level 4 — Processes, Never Stores](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#level-4--processes-never-stores): Services with no-retention commitments, local or encrypted storage, and verifiable data flows.
+- [Level 1 — On Your Device](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#level-1--on-your-device): Local AI tools where data never leaves the machine, including Brethof Voice Pro, Hyperconsciousness, Jan, and llama.cpp.
+- [Level 2 — On Your Server](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#level-2--on-your-server): Self-hosted AI services you control, detailing telemetry defaults and configuration options for Anything LLM, Immich, and LibreChat.
+- [Level 3 — Can't See, Provably](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#level-3--cant-see-provably): Hosted AI services using cryptography to prevent operator access, featuring Confer, Ente Photos, and Maple with enclave verification.
+- [Level 4 — Processes, Never Stores](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#level-4--processes-never-stores): Cloud AI services that process data without retaining it, including Brethof Brain and Lumo with zero-access encryption.
 - [Open-Weights Models You Can Audit](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#open-weights-models-you-can-audit): Open-weights models with licenses, local run instructions, and specific commercial usage restrictions.
-- [Privacy Auditing Tools](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#privacy-auditing-tools): Tools for static analysis, network interception, and firewalling to verify vendor privacy claims.
+- [Privacy Auditing Tools](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#privacy-auditing-tools): Network monitoring and packet capture tools for verifying vendor privacy claims, including Exodus Privacy, Little Snitch, and Wireshark.
 - [Related work](https://github.com/BrethofAI/awesome-private-ai/blob/main/README.md#related-work): Related repositories covering local AI, license analysis, tool discovery, and privacy-violating practices.
