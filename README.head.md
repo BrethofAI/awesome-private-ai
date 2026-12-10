@@ -3,8 +3,7 @@
 > AI tools that treat your data as yours. **Privacy by architecture, not by policy page.**
 
 Maintained by [Brethof AI](https://brethof.ai). Companion to
-[awesome-local-ai](https://github.com/BrethofAI/awesome-local-ai),
-[awesome-ai-minefield](https://github.com/BrethofAI/awesome-ai-minefield), and
+[awesome-local-ai](https://github.com/BrethofAI/awesome-local-ai) and
 [awesome-llms-txt](https://github.com/BrethofAI/awesome-llms-txt).
 
 ## Why this list exists — and how it differs from awesome-local-ai
@@ -42,9 +41,8 @@ Each entry also says what still leaves the machine — telemetry defaults,
 update checks, optional cloud features — and how to turn it off.
 
 We list both **architectures** and **vendors / tools** that implement
-them. Be skeptical of any vendor's claim — verify against their
-[awesome-ai-minefield](https://github.com/BrethofAI/awesome-ai-minefield) entry
-when in doubt.
+them. Be skeptical of any vendor's claim — verify against their own
+terms of service and source when in doubt.
 
 <!-- github-only -->
 ## Legend
