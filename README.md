@@ -75,7 +75,7 @@ Nothing leaves the machine — the strongest guarantee there is. The full catalo
 
 - **[Brethof Voice Pro](https://brethof.ai/voice/)** — 🏠 🔒 💰  
   Voice-to-text, translation and subtitles that never leave your machine: audio, transcripts, translations and personal training data stay local. 30 transcription languages (+22 Chinese dialects), offline translation across 38, SRT/VTT subtitles, a voice keyboard, an MCP server for agents. The network sees a licence key and a version string at launch, and nothing once the update check is off and the models are on disk. *Disclosure: maintained by us.*
-- **[Hyperconsciousness (hc)](https://github.com/louis030195/hyperconsciousness)** — 🆕 🏠 🔓 🆓 ❓  
+- **[Hyperconsciousness (hc)](https://github.com/louis030195/hyperconsciousness)** — 🏠 🔓 🆓 ❓  
   Encrypted, append-only knowledge store for agents (Rust, MIT) with scoped, expiring grants over MCP/HTTP; works with no hosted service, device sync optional. Developer alpha, no independent audit yet; installer builds auto-update from GitHub by default. Anything returned to a hosted model is visible to that model's provider.  
   <sub>★ 10 · last push 2026-11-16</sub>
 - **[Jan](https://jan.ai)** — 🏠 🔓 🆓  
@@ -97,7 +97,7 @@ You run the whole stack on hardware you control, so the vendor never sees your d
 
 - **[Anything LLM](https://anythingllm.com)** — 🏠 🏗️ 🔓 🆓  
   Self-hosted workspace with built-in RAG over your documents, MIT. Anonymous telemetry (PostHog) is ON by default — turn it off with DISABLE_TELEMETRY=true or under Privacy in the app.
-- **[Immich](https://immich.app/)** — 🆕 🏗️ 🔓 🆓  
+- **[Immich](https://immich.app/)** — 🏗️ 🔓 🆓  
   Self-hosted photo and video library; face recognition, CLIP search and OCR run in your own machine-learning container. Leaves the server by default: a new-version check, map tiles from tiles.immich.cloud, and a one-time ML model download from Hugging Face — all can be switched off in the config. AGPL-3.0.
 - **[LibreChat](https://github.com/LibreChat-AI/LibreChat)** — 🏗️ 🔓 🆓  
   Multi-model chat platform (MIT), owned by ClickHouse since Nov 2025. No vendor telemetry; logs stay on your server unless you point OpenTelemetry/Langfuse somewhere.  
@@ -119,14 +119,14 @@ You run the whole stack on hardware you control, so the vendor never sees your d
 
 Hosted, but the operator is locked out by cryptography, not by promise: end-to-end encryption, or a hardware enclave whose running code your client verifies before it sends anything.
 
-- **[Confer](https://confer.to/)** — 🆕 ☁️ 🆓 💰  
+- **[Confer](https://confer.to/)** — ☁️ 🆓 💰  
   AI chat from Signal's founder: history encrypted with passkey-derived keys that never leave your device; prompts are encrypted from your device into a confidential VM whose attestation the client checks against a public transparency log first; reproducible builds. Leaves the machine: product analytics to Confer's own API (pageviews, login events, timezone, user ID), and connectors (Gmail, Calendar) call Google from the client. Server source published without a licence. Free tier 20 messages a day; membership $34.99/month.
 - **[Ente Photos](https://ente.com)** — ☁️ 🏗️ 🏠 🔓 📜 🇪🇺 🆓 💰  
   End-to-end encrypted photo storage whose AI search (faces, scenes) runs on your device; the server only ever holds ciphertext and can be self-hosted. AGPL-3.0.
 - **[Maple (OpenSecret)](https://github.com/MaplePrivacyLabs/Maple)** — ☁️ 🔓 🆓 💰  
   Private AI chat: messages encrypted on device, decrypted only inside attested AWS Nitro Enclaves; the client checks signed measurements first. From there, inference goes only to GPU-TEE providers whose attestation the enclave checks first: Tinfoil and Continuum (Edgeless Systems' Privatemode). Leaves the enclaves: web search (on by default, toggle in the chat box) sends the model's search queries and opened URLs to Kagi; the desktop app checks for updates at launch and hourly (updates.trymaple.ai, GitHub fallback; can be turned off in settings). Hosted, needs an account.  
   <sub>★ 126 · v3.4.10 (2026-11-21)</sub>
-- **[Privatemode](https://www.privatemode.ai/)** — 🆕 ☁️ 🔓 🆓 💰 🇪🇺  
+- **[Privatemode](https://www.privatemode.ai/)** — ☁️ 🔓 🆓 💰 🇪🇺  
   Confidential-computing AI API and chat from Edgeless Systems (Germany) on AMD SEV-SNP / Intel TDX / NVIDIA H100-B200 confidential computing; the client-side proxy or SDK verifies remote attestation before any prompt is sent. Prompts are not stored or trained on; the web app keeps history in the browser. Leaves the machine: IP, timestamps, API key and token usage (up to 90 days; per-key usage kept for billing). Proxy and chat client MIT, core source-available for audit. EU-hosted.
 - **[Tinfoil](https://tinfoil.sh)** — ☁️ 🔓 💰  
   Confidential-computing inference for open models: the client verifies the enclave's attestation against open-source code in transparency logs, then encrypts end-to-end to it — isolated from the host operator. Hosted.
@@ -135,9 +135,9 @@ Hosted, but the operator is locked out by cryptography, not by promise: end-to-e
 
 These services have to read your data to do their job. What earns a place here is what happens next: a written no-retention, no-training commitment; nothing stored except on your machine or under a key only you hold; and a data flow you can check.
 
-- **[Brethof Brain](https://brethof.ai/brain/)** — 🆕 ☁️ 🆓 💰  
+- **[Brethof Brain](https://brethof.ai/brain/)** — ☁️ 🆓 💰  
   Memory for AI agents that processes your conversations and stores none of them on our side: our hub reads each exchange to curate it and keeps none of it. The memory itself lives on your machine (local edition), or encrypted in Germany under a passphrase only you hold (hosted) — ciphertext to everyone, us included, while locked. Processing runs on secure compute in Zurich; the model provider is bound by contract not to log, retain or train. The client is source-available: read every line and see what leaves. Disclosure: maintained by us.
-- **[Lumo (Proton)](https://lumo.proton.me)** — 🆕 ☁️ 🔓 🇪🇺 🆓 💰  
+- **[Lumo (Proton)](https://lumo.proton.me)** — ☁️ 🔓 🇪🇺 🆓 💰  
   Proton's AI assistant: its Terms bar using your chats to improve the service and say content is zero-access encrypted once processed; saved chats live on your device and sync with zero-access encryption. Runs on Proton-controlled servers in the EU; the apps are open source (the backend is not). Optional web search sends a simplified query to partner APIs. Guest use needs no account.
 
 ## Open-Weights Models You Can Audit
@@ -178,7 +178,7 @@ Verify the claims of vendors you have to use.
 - **[OpenSnitch](https://github.com/evilsocket/opensnitch)** — 🔓 🆓 🐧  
   Application-level firewall for Linux. Confirm a desktop AI tool isn't talking to anyone.  
   <sub>★ 14.3k · v1.8.0 (2025-12-15)</sub>
-- **[Portmaster](https://safing.io/)** — 🆕 🔓 🆓 💰 🐧  
+- **[Portmaster](https://safing.io/)** — 🔓 🆓 💰 🐧  
   Application firewall that shows and blocks every connection per app — see what your AI tools contact. Windows and Linux. Leaves the machine: signed updates and blocklist/GeoIP data download automatically, and DNS goes to Cloudflare over DoT by default (configurable). Network history and the SPN relay are paid. GPL-3.0.
 - **[Wireshark](https://www.wireshark.org)** — 🔓 🆓  
   Packet capture and analysis. Last-resort proof of what crosses the network.
