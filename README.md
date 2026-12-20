@@ -178,6 +178,7 @@ Verify the claims of vendors you have to use.
   <sub>★ 14.4k · v1.8.0 (2025-12-15)</sub>
 - **[Portmaster](https://safing.io/)** — 🔓 🆓 💰 🐧  
   Application firewall that shows and blocks every connection per app — see what your AI tools contact. Windows and Linux. Leaves the machine: signed updates and blocklist/GeoIP data download automatically, and DNS goes to Cloudflare over DoT by default (configurable). Network history and the SPN relay are paid. GPL-3.0.
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - **[Wireshark](https://www.wireshark.org)** — 🔓 🆓  
   Packet capture and analysis. Last-resort proof of what crosses the network.
 
