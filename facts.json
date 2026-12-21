@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "entries": {
   "anything-llm": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Anything LLM",
    "url": "https://anythingllm.com",
    "web": {
@@ -12,7 +12,7 @@
    }
   },
   "brethof-brain": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Brethof Brain",
    "url": "https://brethof.ai/brain/",
    "web": {
@@ -22,7 +22,7 @@
    }
   },
   "brethof-voice-pro": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Brethof Voice Pro",
    "url": "https://brethof.ai/voice/",
    "web": {
@@ -32,7 +32,7 @@
    }
   },
   "confer": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Confer",
    "url": "https://confer.to/",
    "web": {
@@ -42,7 +42,7 @@
    }
   },
   "deepseek-v4": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "DeepSeek V4 / V4.1",
    "url": "https://huggingface.co/deepseek-ai",
    "web": {
@@ -52,7 +52,7 @@
    }
   },
   "ente": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Ente Photos",
    "url": "https://ente.com",
    "web": {
@@ -62,7 +62,7 @@
    }
   },
   "exodus-privacy": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Exodus Privacy",
    "url": "https://exodus-privacy.eu.org",
    "web": {
@@ -72,7 +72,7 @@
    }
   },
   "gemma": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Gemma 4",
    "url": "https://deepmind.google/models/gemma/",
    "web": {
@@ -82,7 +82,7 @@
    }
   },
   "glm-5-3": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "GLM-5.3",
    "url": "https://huggingface.co/zai-org/GLM-5.3",
    "web": {
@@ -92,12 +92,12 @@
    }
   },
   "hyperconsciousness": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "github": {
     "archived": false,
     "description": "iCloud for agents. An encrypted, permissioned knowledge layer for humans and agents.",
     "licence": "MIT",
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-14",
     "release": null,
     "released": null,
     "repo": "louis030195/hyperconsciousness",
@@ -108,7 +108,7 @@
    "url": "https://github.com/louis030195/hyperconsciousness"
   },
   "immich": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Immich",
    "url": "https://immich.app/",
    "web": {
@@ -118,7 +118,7 @@
    }
   },
   "jan": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Jan",
    "url": "https://jan.ai",
    "web": {
@@ -128,7 +128,7 @@
    }
   },
   "kimi-k3": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Kimi K3",
    "url": "https://huggingface.co/moonshotai/Kimi-K3",
    "web": {
@@ -138,23 +138,23 @@
    }
   },
   "librechat": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "github": {
     "archived": false,
     "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
     "licence": "MIT",
-    "pushed": "2026-12-14",
+    "pushed": "2026-12-21",
     "release": null,
     "released": null,
     "repo": "LibreChat-AI/LibreChat",
-    "stars": 48196
+    "stars": 48413
    },
    "github_ref": "LibreChat-AI/LibreChat",
    "name": "LibreChat",
    "url": "https://github.com/LibreChat-AI/LibreChat"
   },
   "little-snitch": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Little Snitch",
    "url": "https://www.obdev.at/products/littlesnitch/",
    "web": {
@@ -164,23 +164,23 @@
    }
   },
   "llama-cpp": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "github": {
     "archived": false,
     "description": "LLM inference in C/C++",
     "licence": "MIT",
-    "pushed": "2026-12-14",
-    "release": "v1.1.1",
-    "released": "2026-12-04",
+    "pushed": "2026-12-20",
+    "release": "v1.2.0",
+    "released": "2026-12-16",
     "repo": "ggml-org/llama.cpp",
-    "stars": 139195
+    "stars": 140010
    },
    "github_ref": "ggml-org/llama.cpp",
    "name": "llama.cpp",
    "url": "https://github.com/ggml-org/llama.cpp"
   },
   "lm-studio": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "LM Studio",
    "url": "https://lmstudio.ai",
    "web": {
@@ -190,7 +190,7 @@
    }
   },
   "localai": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "LocalAI",
    "url": "https://localai.io",
    "web": {
@@ -200,7 +200,7 @@
    }
   },
   "lumo": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Lumo (Proton)",
    "url": "https://lumo.proton.me",
    "web": {
@@ -210,23 +210,23 @@
    }
   },
   "maple": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "github": {
     "archived": false,
     "description": "Maple - Private AI Chat",
     "licence": "MIT",
-    "pushed": "2026-12-14",
-    "release": "v3.4.11",
-    "released": "2026-12-13",
+    "pushed": "2026-12-21",
+    "release": "v3.4.13",
+    "released": "2026-12-20",
     "repo": "MaplePrivacyLabs/Maple",
-    "stars": 155
+    "stars": 158
    },
    "github_ref": "MaplePrivacyLabs/Maple",
    "name": "Maple (OpenSecret)",
    "url": "https://github.com/MaplePrivacyLabs/Maple"
   },
   "mistral": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Mistral Large 3 / Small 4",
    "url": "https://huggingface.co/mistralai",
    "web": {
@@ -236,7 +236,7 @@
    }
   },
   "mitmproxy": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "mitmproxy",
    "url": "https://mitmproxy.org",
    "web": {
@@ -246,7 +246,7 @@
    }
   },
   "muse-glimmer": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Muse Glimmer (Meta)",
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
    "web": {
@@ -256,33 +256,33 @@
    }
   },
   "ollama": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Ollama",
    "url": "https://ollama.com",
    "web": {
     "final": "https://ollama.com/",
     "status": 200,
-    "title": "Ollama · Run AI models locally and in the cloud"
+    "title": "Ollama · Ready for work"
    }
   },
   "open-notebook": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "github": {
     "archived": false,
     "description": "An Open Source implementation of Notebook LM with more flexibility and features",
     "licence": "MIT",
-    "pushed": "2026-12-13",
+    "pushed": "2026-12-20",
     "release": "v1.16.0",
     "released": "2026-11-29",
     "repo": "lfnovo/open-notebook",
-    "stars": 42853
+    "stars": 43039
    },
    "github_ref": "lfnovo/open-notebook",
    "name": "Open Notebook",
    "url": "https://github.com/lfnovo/open-notebook"
   },
   "open-webui": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Open WebUI",
    "url": "https://openwebui.com",
    "web": {
@@ -292,7 +292,7 @@
    }
   },
   "opensnitch": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "github": {
     "archived": false,
     "description": "OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch.",
@@ -301,14 +301,14 @@
     "release": "v1.8.0",
     "released": "2025-12-15",
     "repo": "evilsocket/opensnitch",
-    "stars": 14423
+    "stars": 14441
    },
    "github_ref": "evilsocket/opensnitch",
    "name": "OpenSnitch",
    "url": "https://github.com/evilsocket/opensnitch"
   },
   "portmaster": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Portmaster",
    "url": "https://safing.io/",
    "web": {
@@ -318,7 +318,7 @@
    }
   },
   "privatemode": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Privatemode",
    "url": "https://www.privatemode.ai/",
    "web": {
@@ -328,7 +328,7 @@
    }
   },
   "qwen-3-8": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Qwen 3.8",
    "url": "https://huggingface.co/Qwen",
    "web": {
@@ -338,7 +338,7 @@
    }
   },
   "qwen3-asr": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "github": {
     "archived": false,
     "description": "Qwen3-ASR is an open-source series of ASR models developed by the Qwen team at Alibaba Cloud, supporting stable multilingual speech/music/song recognition, language detection and timestamp prediction.",
@@ -347,30 +347,30 @@
     "release": null,
     "released": null,
     "repo": "QwenLM/Qwen3-ASR",
-    "stars": 4031
+    "stars": 4055
    },
    "github_ref": "QwenLM/Qwen3-ASR",
    "name": "Qwen3-ASR",
    "url": "https://github.com/QwenLM/Qwen3-ASR"
   },
   "ragflow": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "github": {
     "archived": false,
     "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
     "licence": "Apache-2.0",
-    "pushed": "2026-12-14",
+    "pushed": "2026-12-19",
     "release": "v1.1.0",
     "released": "2026-12-07",
     "repo": "infiniflow/ragflow",
-    "stars": 95532
+    "stars": 95730
    },
    "github_ref": "infiniflow/ragflow",
    "name": "RAGFlow",
    "url": "https://github.com/infiniflow/ragflow"
   },
   "tinfoil": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Tinfoil",
    "url": "https://tinfoil.sh",
    "web": {
@@ -380,17 +380,17 @@
    }
   },
   "vllm": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "vLLM",
    "url": "https://docs.vllm.ai",
    "web": {
     "final": "https://docs.vllm.ai/en/latest/",
-    "status": 200,
-    "title": "vLLM"
+    "status": 429,
+    "title": "Just a moment..."
    }
   },
   "whisper": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "github": {
     "archived": false,
     "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
@@ -399,14 +399,14 @@
     "release": "v20250625",
     "released": "2025-06-26",
     "repo": "openai/whisper",
-    "stars": 114697
+    "stars": 115211
    },
    "github_ref": "openai/whisper",
    "name": "Whisper",
    "url": "https://github.com/openai/whisper"
   },
   "whisper-cpp": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "github": {
     "archived": false,
     "description": "Port of OpenAI's Whisper model in C/C++",
@@ -415,14 +415,14 @@
     "release": "v1.9.6",
     "released": "2026-11-23",
     "repo": "ggml-org/whisper.cpp",
-    "stars": 56168
+    "stars": 56296
    },
    "github_ref": "ggml-org/whisper.cpp",
    "name": "whisper.cpp",
    "url": "https://github.com/ggml-org/whisper.cpp"
   },
   "wireshark": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "name": "Wireshark",
    "url": "https://www.wireshark.org",
    "web": {

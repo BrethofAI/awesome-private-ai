@@ -1,5 +1,5 @@
-## Facts 2026-12-14 — 37 entries, 3 change(s)
+## Facts 2026-12-21 — 37 entries, 3 change(s)
 
-- **title** Ente Photos: homepage title was «Ente Photos: Store and share your photos with absolute privacy», now «Ente – Encrypted Photo Storage, 2FA & Document Vault»
-- **release** Maple (OpenSecret): v3.4.10 → v3.4.11 (2026-12-13)
-- **release** RAGFlow: v1.0.0 → v1.1.0 (2026-12-07)
+- **release** llama.cpp: v1.1.1 → v1.2.0 (2026-12-16)
+- **release** Maple (OpenSecret): v3.4.11 → v3.4.13 (2026-12-20)
+- **title** vLLM: homepage title was «vLLM», now «Just a moment...»

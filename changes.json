@@ -1,24 +1,24 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "since": true,
  "changes": [
   {
-   "slug": "ente",
-   "name": "Ente Photos",
-   "kind": "title",
-   "detail": "homepage title was «Ente Photos: Store and share your photos with absolute privacy», now «Ente – Encrypted Photo Storage, 2FA & Document Vault»"
+   "slug": "llama-cpp",
+   "name": "llama.cpp",
+   "kind": "release",
+   "detail": "v1.1.1 → v1.2.0 (2026-12-16)"
   },
   {
    "slug": "maple",
    "name": "Maple (OpenSecret)",
    "kind": "release",
-   "detail": "v3.4.10 → v3.4.11 (2026-12-13)"
+   "detail": "v3.4.11 → v3.4.13 (2026-12-20)"
   },
   {
-   "slug": "ragflow",
-   "name": "RAGFlow",
-   "kind": "release",
-   "detail": "v1.0.0 → v1.1.0 (2026-12-07)"
+   "slug": "vllm",
+   "name": "vLLM",
+   "kind": "title",
+   "detail": "homepage title was «vLLM», now «Just a moment...»"
   }
  ]
 }
