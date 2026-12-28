@@ -1,24 +1,12 @@
 {
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "since": true,
  "changes": [
-  {
-   "slug": "llama-cpp",
-   "name": "llama.cpp",
-   "kind": "release",
-   "detail": "v1.1.1 → v1.2.0 (2026-12-16)"
-  },
   {
    "slug": "maple",
    "name": "Maple (OpenSecret)",
    "kind": "release",
-   "detail": "v3.4.11 → v3.4.13 (2026-12-20)"
-  },
-  {
-   "slug": "vllm",
-   "name": "vLLM",
-   "kind": "title",
-   "detail": "homepage title was «vLLM», now «Just a moment...»"
+   "detail": "v3.4.13 → v3.4.14 (2026-12-22)"
   }
  ]
 }
