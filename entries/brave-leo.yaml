@@ -1,0 +1,16 @@
+name: Brave Leo
+slug: brave-leo
+url: https://brave.com/leo/
+category: level-4-processes-never-stores
+category_label: Level 4 — Processes, Never Stores
+category_order: 3
+tagline: 'The AI assistant in the Brave browser: no account needed, conversation history stays on your device, and Brave says prompts and answers are not kept. The best of this kind if you want well-known large models. It rests on Brave''s word, not on proof.'
+tags:
+- hosted
+- open source
+- free
+- paid
+added: '2026-12-31'
+verified: '2026-12-31'
+list: private-ai
+rank: 2

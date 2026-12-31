@@ -1,0 +1,12 @@
+name: Cohere Transcribe 2
+slug: cohere-transcribe
+url: https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+category: open-weights-models-you-can-audit
+category_label: Open-Weights Models You Can Audit
+category_order: 4
+tagline: 'The most accurate open speech-to-text model for English and European languages: 4.97% word errors on the Open ASR Leaderboard, where Whisper large-v3 makes 8.24%. Apache-2.0.'
+tags: []
+added: '2026-12-31'
+verified: '2026-12-31'
+list: private-ai
+rank: 4

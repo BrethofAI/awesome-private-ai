@@ -1,12 +1,12 @@
-name: DeepSeek V4.1
+name: DeepSeek V4.1 Flash
 slug: deepseek
-url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash
+url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
 category: open-weights-models-you-can-audit
 category_label: Open-Weights Models You Can Audit
-tagline: Open weights under MIT (V4.1-Flash, September 2026), text and images with a context of up
-  to 1M tokens. Run the weights on your own server; deepseek.com is the hosted service.
+tagline: The most capability for the money on your own server, under the plain MIT licence (build of 14 December 2026). Text and images. It needs about 512 GB of memory. Run the weights yourself; deepseek.com is the hosted service.
 tags: []
 list: private-ai
 added: '2026-04-30'
 category_order: 4
 verified: '2026-12-31'
+rank: 2

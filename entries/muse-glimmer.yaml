@@ -1,12 +1,12 @@
-name: Muse Glimmer (Meta)
+name: Muse Glimmer 1.5 (Meta)
 slug: muse-glimmer
-url: https://huggingface.co/meta-models/Muse-Glimmer-30B
+url: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
 category: open-weights-models-you-can-audit
 category_label: Open-Weights Models You Can Audit
-tagline: Meta's current open-weights line (30B, August 2026), Apache-2.0 and not gated — unlike
-  Llama 4, whose custom licence needs manual download approval.
+tagline: 'The best open model for a single graphics card: 30B, Apache-2.0, December 2026, and the highest-scoring open model under 40B on the Artificial Analysis index. A 3-bit file fits into 16 GB of graphics memory.'
 tags: []
 list: private-ai
 added: '2026-09-29'
 category_order: 4
-verified: '2026-10-05'
+verified: '2026-12-31'
+rank: 3

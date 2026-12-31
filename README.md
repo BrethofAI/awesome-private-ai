@@ -62,10 +62,10 @@ terms of service and source when in doubt.
 ## Contents
 
 - [Level 1 — On Your Device](#level-1-—-on-your-device) (9)
-- [Level 2 — On Your Server](#level-2-—-on-your-server) (9)
-- [Level 3 — Can't See, Provably](#level-3-—-can't-see-provably) (5)
-- [Level 4 — Processes, Never Stores](#level-4-—-processes-never-stores) (1)
-- [Open-Weights Models You Can Audit](#open-weights-models-you-can-audit) (9)
+- [Level 2 — On Your Server](#level-2-—-on-your-server) (6)
+- [Level 3 — Can't See, Provably](#level-3-—-can't-see-provably) (4)
+- [Level 4 — Processes, Never Stores](#level-4-—-processes-never-stores) (2)
+- [Open-Weights Models You Can Audit](#open-weights-models-you-can-audit) (5)
 - [Privacy Auditing Tools](#privacy-auditing-tools) (8)
 
 <!-- The list below is generated from entries/*.yaml by scripts/gen_awesome_readme.py. Edit the YAML, not this section. -->
@@ -99,43 +99,33 @@ Nothing leaves the machine — the strongest guarantee there is. The full catalo
 
 You run the whole stack on hardware you control, so the vendor never sees your data. Watch the defaults: several phone home for telemetry until you switch it off, and each entry says how.
 
-- **[Anything LLM](https://anythingllm.com)** — 🏠 🏗️ 🔓 🆓  
-  Self-hosted workspace with built-in RAG over your documents, MIT. Anonymous telemetry (PostHog) is ON by default — turn it off with DISABLE_TELEMETRY=true or under Privacy in the app.
-- **[Immich](https://immich.app/)** — 🏗️ 🔓 🆓  
-  Self-hosted photo and video library; face recognition, CLIP search and OCR run in your own machine-learning container. Leaves the server by default: a new-version check, map tiles from tiles.immich.cloud, and a one-time ML model download from Hugging Face — all can be switched off in the config. AGPL-3.0.
-- **[LibreChat](https://github.com/LibreChat-AI/LibreChat)** — 🏗️ 🔓 🆓  
-  Multi-model chat platform (MIT), owned by ClickHouse since Nov 2025. No vendor telemetry; logs stay on your server unless you point OpenTelemetry/Langfuse somewhere.  
-  <sub>★ 48.7k · last push 2026-12-28</sub>
-- **[LocalAI](https://localai.io)** — 🏠 🏗️ 🔓 🆓  
-  OpenAI- and Anthropic-compatible server for text, voice, image, video and agents (MIT). No telemetry; only model/backend downloads from its gallery leave the box.
-- **[Open Notebook](https://github.com/lfnovo/open-notebook)** — 🏗️ 🔓 🆓  
-  Self-hosted, open-source alternative to NotebookLM (MIT), with your own model backends and no cloud dependency.  
-  <sub>★ 43.3k · v1.16.0 (2026-11-29)</sub>
+- **[vLLM](https://docs.vllm.ai)** — 🏗️ 🔓 🆓  
+  High-throughput LLM serving you run yourself — no per-token middleman. Sends anonymous usage stats (hardware, model architecture, config) by default; opt out with VLLM_NO_USAGE_STATS=1 or DO_NOT_TRACK=1.
 - **[Open WebUI](https://openwebui.com)** — 🏗️ 🆓  
   Self-hosted chat UI for local + remote LLMs; pair it with Ollama or any OpenAI-compatible backend. Source-available since v0.6.6 (Apr 2025): BSD-3 plus a branding clause (over 50 users in 30 days may not remove the branding without permission); its docs say it is not OSI open source. Telemetry off in the official image, but it checks GitHub for updates by default — ENABLE_VERSION_UPDATE_CHECK=false or OFFLINE_MODE=true. Core is free; Terminals needs an enterprise licence.
+- **[Immich](https://immich.app/)** — 🏗️ 🔓 🆓  
+  Self-hosted photo and video library; face recognition, CLIP search and OCR run in your own machine-learning container. Leaves the server by default: a new-version check, map tiles from tiles.immich.cloud, and a one-time ML model download from Hugging Face — all can be switched off in the config. AGPL-3.0.
 - **[RAGFlow](https://github.com/infiniflow/ragflow)** — 🏗️ 🔓 🆓  
   Self-hosted RAG engine with agents (Apache-2.0); you host the whole stack in Docker and can pair it with local models.  
   <sub>★ 96k · v1.1.0 (2026-12-07)</sub>
 - **[SearXNG](https://github.com/searxng/searxng)** — 🆕 🏗️ 🔓 🆓  
   Self-hosted metasearch that neither tracks nor profiles its users; the usual web search for a private AI setup. The search engines it asks still see the query, coming from your server. AGPL-3.0.
-- **[vLLM](https://docs.vllm.ai)** — 🏗️ 🔓 🆓  
-  High-throughput LLM serving you run yourself — no per-token middleman. Sends anonymous usage stats (hardware, model architecture, config) by default; opt out with VLLM_NO_USAGE_STATS=1 or DO_NOT_TRACK=1.
+- **[Open Notebook](https://github.com/lfnovo/open-notebook)** — 🏗️ 🔓 🆓  
+  Self-hosted, open-source alternative to NotebookLM (MIT), with your own model backends and no cloud dependency.  
+  <sub>★ 43.3k · v1.16.0 (2026-11-29)</sub>
 
 ## Level 3 — Can't See, Provably
 
 Hosted, but the operator is locked out by cryptography, not by promise: end-to-end encryption, or a hardware enclave whose running code your client verifies before it sends anything.
 
-- **[Confer](https://confer.to/)** — ☁️ 🆓 💰  
-  AI chat from Signal's founder: history encrypted with passkey-derived keys that never leave your device; prompts are encrypted from your device into a confidential VM whose attestation the client checks against a public transparency log first; reproducible builds. Leaves the machine: product analytics to Confer's own API (pageviews, login events, timezone, user ID), and connectors (Gmail, Calendar) call Google from the client. Server source published without a licence. Free tier 20 messages a day; membership $34.99/month.
-- **[Ente Photos](https://ente.com)** — ☁️ 🏗️ 🏠 🔓 📜 🇪🇺 🆓 💰  
-  End-to-end encrypted photo storage whose AI search (faces, scenes) runs on your device; the server only ever holds ciphertext and can be self-hosted. AGPL-3.0.
-- **[Maple (OpenSecret)](https://github.com/MaplePrivacyLabs/Maple)** — ☁️ 🔓 🆓 💰  
-  Private AI chat: messages encrypted on device, decrypted only inside attested AWS Nitro Enclaves; the client checks signed measurements first. From there, inference goes only to GPU-TEE providers whose attestation the enclave checks first: Tinfoil and Continuum (Edgeless Systems' Privatemode). Leaves the enclaves: web search (on by default, toggle in the chat box) sends the model's search queries and opened URLs to Kagi; the desktop app checks for updates at launch and hourly (updates.trymaple.ai, GitHub fallback; can be turned off in settings). Hosted, needs an account.  
-  <sub>★ 165 · v3.4.14 (2026-12-22)</sub>
-- **[Privatemode](https://www.privatemode.ai/)** — ☁️ 🔓 🆓 💰 🇪🇺  
-  Confidential-computing AI API and chat from Edgeless Systems (Germany) on AMD SEV-SNP / Intel TDX / NVIDIA H100-B200 confidential computing; the client-side proxy or SDK verifies remote attestation before any prompt is sent. Prompts are not stored or trained on; the web app keeps history in the browser. Leaves the machine: IP, timestamps, API key and token usage (up to 90 days; per-key usage kept for billing). Proxy and chat client MIT, core source-available for audit. EU-hosted.
 - **[Tinfoil](https://tinfoil.sh)** — ☁️ 🔓 💰  
   Confidential-computing inference for open models: the client verifies the enclave's attestation against open-source code in transparency logs, then encrypts end-to-end to it — isolated from the host operator. Hosted.
+- **[Privatemode](https://www.privatemode.ai/)** — ☁️ 🔓 🆓 💰 🇪🇺  
+  Confidential-computing AI API and chat from Edgeless Systems (Germany) on AMD SEV-SNP / Intel TDX / NVIDIA H100-B200 confidential computing; the client-side proxy or SDK verifies remote attestation before any prompt is sent. Prompts are not stored or trained on; the web app keeps history in the browser. Leaves the machine: IP, timestamps, API key and token usage (up to 90 days; per-key usage kept for billing). Proxy and chat client MIT, core source-available for audit. EU-hosted.
+- **[Confer](https://confer.to/)** — ☁️ 🆓 💰  
+  AI chat from Signal's founder: history encrypted with passkey-derived keys that never leave your device; prompts are encrypted from your device into a confidential VM whose attestation the client checks against a public transparency log first; reproducible builds. Leaves the machine: product analytics to Confer's own API (pageviews, login events, timezone, user ID), and connectors (Gmail, Calendar) call Google from the client. Server source published without a licence. Free tier 20 messages a day; membership $34.99/month.
+- **[Apple Private Cloud Compute](https://security.apple.com/blog/private-cloud-compute/)** — 🆕 ☁️ 🔒 🆓  
+  The best choice for people who already live on Apple devices: your iPhone or Mac checks Apple's servers against a public log before it sends anything, and Apple publishes the server software for researchers. The catch: you can't choose which requests leave the device.
 
 ## Level 4 — Processes, Never Stores
 
@@ -143,31 +133,24 @@ These services have to read your data to do their job. What earns a place here i
 
 - **[Lumo (Proton)](https://lumo.proton.me)** — ☁️ 🔓 🇪🇺 🆓 💰  
   Proton's AI assistant: its Terms bar using your chats to improve the service and say content is zero-access encrypted once processed; saved chats live on your device and sync with zero-access encryption. Runs on Proton-controlled servers in the EU; the apps are open source (the backend is not). Optional web search sends a simplified query to partner APIs. Guest use needs no account.
+- **[Brave Leo](https://brave.com/leo/)** — 🆕 ☁️ 🔓 🆓 💰  
+  The AI assistant in the Brave browser: no account needed, conversation history stays on your device, and Brave says prompts and answers are not kept. The best of this kind if you want well-known large models. It rests on Brave's word, not on proof.
 
 ## Open-Weights Models You Can Audit
 
 Closed weights = closed privacy story. Public weights let you read what the model is, run it offline, and verify there's no hidden phone-home in the inference path.
 
-- **[DeepSeek V4.1](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)**  
-  Open weights under MIT (V4.1-Flash, September 2026), text and images with a context of up to 1M tokens. Run the weights on your own server; deepseek.com is the hosted service.
-- **[Gemma 4](https://deepmind.google/models/gemma/)**  
-  Google's open-weights family; Gemma 4 (April 2026; 12B added June 2026) is Apache-2.0 and not gated.
-- **[GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)**  
-  Z.AI's open-weights flagship (December 2026). MIT-style licence with one condition: model-as-a-service businesses with over $1B yearly revenue must pass a Z.AI security review. The smaller GLM-5.3-Flash is plain MIT.
 - **[Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)**  
   Moonshot AI's open-weights model (November 2026), 2.8T parameters, so it needs a server. Modified MIT: model-as-a-service businesses above $20M yearly revenue need a separate agreement, and products over 100M monthly users or $20M monthly revenue must display "Kimi K3.1-Pro". Internal use is exempt.
-- **[Mistral Large 4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B)**  
-  Mistral's open-weights flagship (September 2026), 1T parameters, so it needs a server. Free for your own use; offering it to others as a model service needs a commercial licence from Mistral. For plain Apache-2.0, take the older Mistral Small 4.
-- **[Muse Glimmer (Meta)](https://huggingface.co/meta-models/Muse-Glimmer-30B)**  
-  Meta's current open-weights line (30B, August 2026), Apache-2.0 and not gated — unlike Llama 4, whose custom licence needs manual download approval.
+- **[DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)**  
+  The most capability for the money on your own server, under the plain MIT licence (build of 14 December 2026). Text and images. It needs about 512 GB of memory. Run the weights yourself; deepseek.com is the hosted service.
+- **[Muse Glimmer 1.5 (Meta)](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)**  
+  The best open model for a single graphics card: 30B, Apache-2.0, December 2026, and the highest-scoring open model under 40B on the Artificial Analysis index. A 3-bit file fits into 16 GB of graphics memory.
+- **[Cohere Transcribe 2](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)** — 🆕  
+  The most accurate open speech-to-text model for English and European languages: 4.97% word errors on the Open ASR Leaderboard, where Whisper large-v3 makes 8.24%. Apache-2.0.
 - **[Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR)**  
   Multilingual ASR model (0.6B / 1.7B, open weights). Powers transcription in Brethof Voice Pro.  
   <sub>★ 4.1k · last push 2026-06-26</sub>
-- **[Qwen4](https://huggingface.co/Qwen/Qwen4-35B-A3B)**  
-  Alibaba's current open-weights generation (December 2026). Qwen4-35B-A3B is Apache-2.0, takes text and images, and has a 1M-token context; small enough for a good home graphics card. The older Qwen3.8-27B is Apache-2.0 too.
-- **[Whisper](https://github.com/openai/whisper)**  
-  OpenAI's open-weights speech recognition, MIT. No model newer than large-v3-turbo (October 2024), but the repo is maintained.  
-  <sub>★ 116.3k · v20250625 (2025-06-26)</sub>
 
 ## Privacy Auditing Tools
 

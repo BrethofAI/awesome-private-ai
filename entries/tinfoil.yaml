@@ -3,9 +3,7 @@ slug: tinfoil
 url: https://tinfoil.sh
 category: level-3-cant-see-provably
 category_label: Level 3 — Can't See, Provably
-tagline: 'Confidential-computing inference for open models: the client verifies the enclave''s
-  attestation against open-source code in transparency logs, then encrypts end-to-end to it
-  — isolated from the host operator. Hosted.'
+tagline: 'Confidential-computing inference for open models: the client verifies the enclave''s attestation against open-source code in transparency logs, then encrypts end-to-end to it — isolated from the host operator. Hosted.'
 tags:
 - hosted
 - open source
@@ -14,3 +12,4 @@ list: private-ai
 added: '2026-09-29'
 category_order: 2
 verified: '2026-10-05'
+rank: 1

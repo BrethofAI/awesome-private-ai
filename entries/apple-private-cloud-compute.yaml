@@ -1,0 +1,15 @@
+name: Apple Private Cloud Compute
+slug: apple-private-cloud-compute
+url: https://security.apple.com/blog/private-cloud-compute/
+category: level-3-cant-see-provably
+category_label: Level 3 — Can't See, Provably
+category_order: 2
+tagline: 'The best choice for people who already live on Apple devices: your iPhone or Mac checks Apple''s servers against a public log before it sends anything, and Apple publishes the server software for researchers. The catch: you can''t choose which requests leave the device.'
+tags:
+- hosted
+- closed source
+- free
+added: '2026-12-31'
+verified: '2026-12-31'
+list: private-ai
+rank: 4
