@@ -61,10 +61,10 @@ terms of service and source when in doubt.
 <!-- LIST:START -->
 ## Contents
 
-- [Level 1 — On Your Device](#level-1-—-on-your-device) (9)
-- [Level 2 — On Your Server](#level-2-—-on-your-server) (6)
-- [Level 3 — Can't See, Provably](#level-3-—-can't-see-provably) (4)
-- [Level 4 — Processes, Never Stores](#level-4-—-processes-never-stores) (2)
+- [Level 1 — On Your Device](#level-1--on-your-device) (9)
+- [Level 2 — On Your Server](#level-2--on-your-server) (6)
+- [Level 3 — Can't See, Provably](#level-3--cant-see-provably) (4)
+- [Level 4 — Processes, Never Stores](#level-4--processes-never-stores) (2)
 - [Open-Weights Models You Can Audit](#open-weights-models-you-can-audit) (5)
 - [Privacy Auditing Tools](#privacy-auditing-tools) (8)
 
