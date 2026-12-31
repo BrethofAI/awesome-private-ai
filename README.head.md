@@ -40,6 +40,9 @@ sends your data home doesn't make level 1 either.
 Each entry also says what still leaves the machine — telemetry defaults,
 update checks, optional cloud features — and how to turn it off.
 
+We keep only the best of each kind; the rest is in
+[The Global Almanac](https://theglobalalmanac.com/).
+
 We list both **architectures** and **vendors / tools** that implement
 them. Be skeptical of any vendor's claim — verify against their own
 terms of service and source when in doubt.

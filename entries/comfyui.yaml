@@ -1,0 +1,15 @@
+name: ComfyUI
+slug: comfyui
+url: https://github.com/Comfy-Org/ComfyUI
+category: level-1-on-your-device
+category_label: Level 1 — On Your Device
+tagline: Image, video and audio generation on your own graphics card. GPL-3.0. Its optional partner
+  nodes call hosted models, so leave those out to keep everything on the machine.
+tags:
+- on-device
+- open source
+- free
+list: private-ai
+added: '2026-12-31'
+category_order: 0
+verified: '2026-12-31'

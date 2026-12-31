@@ -1,0 +1,15 @@
+name: Handy
+slug: handy
+url: https://github.com/cjpais/Handy
+category: level-1-on-your-device
+category_label: Level 1 — On Your Device
+tagline: Press a shortcut, speak, and the text appears in any app. Transcription works completely
+  offline. MIT.
+tags:
+- on-device
+- open source
+- free
+list: private-ai
+added: '2026-12-31'
+category_order: 0
+verified: '2026-12-31'

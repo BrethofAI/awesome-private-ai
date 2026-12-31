@@ -1,0 +1,13 @@
+name: Mistral Large 4
+slug: mistral-large-4
+url: https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B
+category: open-weights-models-you-can-audit
+category_label: Open-Weights Models You Can Audit
+tagline: Mistral's open-weights flagship (September 2026), 1T parameters, so it needs a server. Free
+  for your own use; offering it to others as a model service needs a commercial licence from Mistral.
+  For plain Apache-2.0, take the older Mistral Small 4.
+tags: []
+list: private-ai
+added: '2026-09-29'
+category_order: 4
+verified: '2026-12-31'

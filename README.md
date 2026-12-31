@@ -40,6 +40,9 @@ sends your data home doesn't make level 1 either.
 Each entry also says what still leaves the machine — telemetry defaults,
 update checks, optional cloud features — and how to turn it off.
 
+We keep only the best of each kind; the rest is in
+[The Global Almanac](https://theglobalalmanac.com/).
+
 We list both **architectures** and **vendors / tools** that implement
 them. Be skeptical of any vendor's claim — verify against their own
 terms of service and source when in doubt.
@@ -58,12 +61,12 @@ terms of service and source when in doubt.
 <!-- LIST:START -->
 ## Contents
 
-- [Level 1 — On Your Device](#level-1-—-on-your-device) (7)
-- [Level 2 — On Your Server](#level-2-—-on-your-server) (8)
+- [Level 1 — On Your Device](#level-1-—-on-your-device) (9)
+- [Level 2 — On Your Server](#level-2-—-on-your-server) (9)
 - [Level 3 — Can't See, Provably](#level-3-—-can't-see-provably) (5)
 - [Level 4 — Processes, Never Stores](#level-4-—-processes-never-stores) (2)
 - [Open-Weights Models You Can Audit](#open-weights-models-you-can-audit) (9)
-- [Privacy Auditing Tools](#privacy-auditing-tools) (6)
+- [Privacy Auditing Tools](#privacy-auditing-tools) (8)
 
 <!-- The list below is generated from entries/*.yaml by scripts/gen_awesome_readme.py. Edit the YAML, not this section. -->
 
@@ -73,9 +76,10 @@ Nothing leaves the machine — the strongest guarantee there is. The full catalo
 
 - **[Brethof Voice Pro](https://brethof.ai/voice/)** — 🏠 🔒 💰  
   Voice-to-text, translation and subtitles that never leave your machine: audio, transcripts, translations and personal training data stay local. 30 transcription languages (+22 Chinese dialects), offline translation across 38, SRT/VTT subtitles, a voice keyboard, an MCP server for agents. The network sees a licence key and a version string at launch, and nothing once the update check is off and the models are on disk. *Disclosure: maintained by us.*
-- **[Hyperconsciousness (hc)](https://github.com/louis030195/hyperconsciousness)** — 🏠 🔓 🆓 ❓  
-  Encrypted, append-only knowledge store for agents (Rust, MIT) with scoped, expiring grants over MCP/HTTP; works with no hosted service, device sync optional. Developer alpha, no independent audit yet; installer builds auto-update from GitHub by default. Anything returned to a hosted model is visible to that model's provider.  
-  <sub>★ 10 · last push 2026-11-30</sub>
+- **[ComfyUI](https://github.com/Comfy-Org/ComfyUI)** — 🆕 🏠 🔓 🆓  
+  Image, video and audio generation on your own graphics card. GPL-3.0. Its optional partner nodes call hosted models, so leave those out to keep everything on the machine.
+- **[Handy](https://github.com/cjpais/Handy)** — 🆕 🏠 🔓 🆓  
+  Press a shortcut, speak, and the text appears in any app. Transcription works completely offline. MIT.
 - **[Jan](https://jan.ai)** — 🏠 🔓 🆓  
   Open-source (Apache-2.0) desktop chat that works fully offline; conversations and logs stay on your computer unless you choose a remote API. It checks jan.ai/GitHub for updates; usage analytics are opt-in at first launch.
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — 🏠 🔓 🆓  
@@ -85,6 +89,8 @@ Nothing leaves the machine — the strongest guarantee there is. The full catalo
   Desktop app for running local models (plus the newer Bionic agent app); chats and documents stay on your machine when you use local models, no account needed. Closed source (CLI, SDKs and MLX engine are MIT). It still sends update checks and model searches to LM Studio, and sells optional paid cloud models (Bionic+/Pro) — the free tier is local.
 - **[Ollama](https://ollama.com)** — 🏠 🔓 🆓  
   Local LLM runtime, MIT, no account needed for local models. Its cloud features (cloud models, web search) are on by default — for local-only, set OLLAMA_NO_CLOUD=1 or "disable_ollama_cloud": true in ~/.ollama/server.json. The macOS/Windows app auto-downloads updates.
+- **[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)** — 🆕 🏠 🔓 🆓 iOS Android  
+  Runs language models on your phone, with no account. MIT. Chats leave the phone only through features you switch on, such as web search or a remote server; the app still contacts the network for model downloads and device rules.
 - **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)** — 🏠 🔓 🆓  
   Whisper speech recognition fully offline on-device, including phones. MIT.  
   <sub>★ 56k · v1.9.6 (2026-11-23)</sub>
@@ -110,6 +116,8 @@ You run the whole stack on hardware you control, so the vendor never sees your d
 - **[RAGFlow](https://github.com/infiniflow/ragflow)** — 🏗️ 🔓 🆓  
   Self-hosted RAG engine with agents (Apache-2.0); you host the whole stack in Docker and can pair it with local models.  
   <sub>★ 95.2k · v1.0.0 (2026-11-06)</sub>
+- **[SearXNG](https://github.com/searxng/searxng)** — 🆕 🏗️ 🔓 🆓  
+  Self-hosted metasearch that neither tracks nor profiles its users; the usual web search for a private AI setup. The search engines it asks still see the query, coming from your server. AGPL-3.0.
 - **[vLLM](https://docs.vllm.ai)** — 🏗️ 🔓 🆓  
   High-throughput LLM serving you run yourself — no per-token middleman. Sends anonymous usage stats (hardware, model architecture, config) by default; opt out with VLLM_NO_USAGE_STATS=1 or DO_NOT_TRACK=1.
 
@@ -142,23 +150,23 @@ These services have to read your data to do their job. What earns a place here i
 
 Closed weights = closed privacy story. Public weights let you read what the model is, run it offline, and verify there's no hidden phone-home in the inference path.
 
-- **[DeepSeek V4 / V4.1](https://huggingface.co/deepseek-ai)**  
-  Open-weights frontier reasoning models, MIT: V4-Pro and V4-Flash (April 2026 preview; official releases V4-Flash-0731 and V4-Pro-0813 in July/August 2026) and V4.1-Flash (September 2026). Run the weights locally — deepseek.com is the hosted service.
+- **[DeepSeek V4.1](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)**  
+  Open weights under MIT (V4.1-Flash, September 2026), text and images with a context of up to 1M tokens. Run the weights on your own server; deepseek.com is the hosted service.
 - **[Gemma 4](https://deepmind.google/models/gemma/)**  
   Google's open-weights family; Gemma 4 (April 2026; 12B added June 2026) is Apache-2.0 and not gated.
-- **[GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)**  
-  Zhipu (Z.AI) open weights, August 2026. GLM-5.3-Flash is plain MIT; the full GLM-5.3 is MIT-style with one condition — a Z.AI security review, and only for model-as-a-service businesses above $10B revenue. Self-hosting is unrestricted.
-- **[Kimi K3](https://huggingface.co/moonshotai/Kimi-K3)**  
-  Moonshot AI's open-weights model (July 2026) under the Kimi K3 License, a modified MIT: model-as-a-service businesses above $20M annual revenue need a separate agreement, and products over 100M MAU or $20M monthly revenue must display "Kimi K3". Internal use is exempt.
-- **[Mistral Large 3 / Small 4](https://huggingface.co/mistralai)**  
-  Mistral's Apache-2.0 open weights: Large 3 (675B) and Small 4 (119B). Note Mistral Medium 3.5 is under a modified MIT licence that bars companies with over $20M monthly revenue.
+- **[GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)**  
+  Z.AI's open-weights flagship (December 2026). MIT-style licence with one condition: model-as-a-service businesses with over $1B yearly revenue must pass a Z.AI security review. The smaller GLM-5.3-Flash is plain MIT.
+- **[Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)**  
+  Moonshot AI's open-weights model (November 2026), 2.8T parameters, so it needs a server. Modified MIT: model-as-a-service businesses above $20M yearly revenue need a separate agreement, and products over 100M monthly users or $20M monthly revenue must display "Kimi K3.1-Pro". Internal use is exempt.
+- **[Mistral Large 4](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B)**  
+  Mistral's open-weights flagship (September 2026), 1T parameters, so it needs a server. Free for your own use; offering it to others as a model service needs a commercial licence from Mistral. For plain Apache-2.0, take the older Mistral Small 4.
 - **[Muse Glimmer (Meta)](https://huggingface.co/meta-models/Muse-Glimmer-30B)**  
   Meta's current open-weights line (30B, August 2026), Apache-2.0 and not gated — unlike Llama 4, whose custom licence needs manual download approval.
-- **[Qwen 3.8](https://huggingface.co/Qwen)**  
-  Alibaba's current open-weights family (August 2026). Mixed licences: Qwen3.8-27B is Apache-2.0, but Flash-Next and the flagship carry custom licences restricting large or model-as-a-service businesses — check the model card.
 - **[Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR)**  
   Multilingual ASR model (0.6B / 1.7B, open weights). Powers transcription in Brethof Voice Pro.  
   <sub>★ 4k · last push 2026-06-26</sub>
+- **[Qwen4](https://huggingface.co/Qwen/Qwen4-35B-A3B)**  
+  Alibaba's current open-weights generation (December 2026). Qwen4-35B-A3B is Apache-2.0, takes text and images, and has a 1M-token context; small enough for a good home graphics card. The older Qwen3.8-27B is Apache-2.0 too.
 - **[Whisper](https://github.com/openai/whisper)**  
   OpenAI's open-weights speech recognition, MIT. No model newer than large-v3-turbo (October 2024), but the repo is maintained.  
   <sub>★ 114.4k · v20250625 (2025-06-26)</sub>
@@ -171,11 +179,15 @@ Verify the claims of vendors you have to use.
   Static analysis of Android apps' tracker libraries.
 - **[Little Snitch](https://www.obdev.at/products/littlesnitch/)** — 🔒 💰 🆓 🍎 🐧  
   The de-facto standard for spotting what an app sends home. macOS, and since 2026 a Linux edition (eBPF component and web UI GPL-2.0, daemon free but proprietary).
+- **[LuLu](https://objective-see.org/products/lulu.html)** — 🆕 🔓 🆓 🍎  
+  Free, open-source macOS firewall that asks before an unknown program connects out. GPL-3.0.
 - **[mitmproxy](https://mitmproxy.org)** — 🔓 🆓  
   Intercept-and-inspect HTTP/S traffic. See what an "offline" tool actually sends home.
 - **[OpenSnitch](https://github.com/evilsocket/opensnitch)** — 🔓 🆓 🐧  
   Application-level firewall for Linux. Confirm a desktop AI tool isn't talking to anyone.  
   <sub>★ 14.4k · v1.8.0 (2025-12-15)</sub>
+- **[Pi-hole](https://github.com/pi-hole/pi-hole)** — 🆕 🏗️ 🔓 🆓 🐧  
+  Blocks trackers for the whole network and logs every DNS lookup, so you can see which domains an AI app asks for.
 - **[Portmaster](https://safing.io/)** — 🔓 🆓 💰 🐧  
   Application firewall that shows and blocks every connection per app — see what your AI tools contact. Windows and Linux. Leaves the machine: signed updates and blocklist/GeoIP data download automatically, and DNS goes to Cloudflare over DoT by default (configurable). Network history and the SPN relay are paid. GPL-3.0.
 - **[Wireshark](https://www.wireshark.org)** — 🔓 🆓  
@@ -192,12 +204,22 @@ Verify the claims of vendors you have to use.
 
 ## Contributing
 
-Open an issue with the tool, the level of the ladder you think it
-reaches (on-device, self-hosted, provably can't see, or processes but
-keeps nothing), and the verifiable evidence — repo URL,
-ToS clause, whitepaper. Marketing copy is not evidence. Entries live as
-one YAML file each under `entries/`; this README is generated from them,
-so edit the YAML, not the list above.
+A tool is here because we would tell a friend to look at it, and for no
+other reason. We leave out what is merely fine, and we take out what has been
+overtaken. Nobody can pay for a place.
+
+**You use something great that is missing?** Open an issue with its link and
+tell us what makes it a must-see. Say which level of the ladder it
+reaches and link the evidence: repository, terms, whitepaper. Mistakes and dead links are welcome as issues too.
+Entries live as one YAML file each under `entries/`; this README is
+generated from them.
+
+**You made the tool?** This list is our own choice, so we don't take
+submissions from makers here. Your place is with our two sister projects,
+which are open to every working product: add it to
+[The Global Almanac](https://theglobalalmanac.com/), the catalog, and
+launch it on [Debut Week](https://debutweek.com/submit/), where new software
+starts every Monday.
 
 ## License
 

@@ -1,0 +1,14 @@
+name: LuLu
+slug: lulu
+url: https://objective-see.org/products/lulu.html
+category: privacy-auditing-tools
+category_label: Privacy Auditing Tools
+tagline: Free, open-source macOS firewall that asks before an unknown program connects out. GPL-3.0.
+tags:
+- open source
+- free
+- macOS
+list: private-ai
+added: '2026-12-31'
+category_order: 5
+verified: '2026-12-31'

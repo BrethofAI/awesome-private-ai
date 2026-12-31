@@ -1,0 +1,12 @@
+name: DeepSeek V4.1
+slug: deepseek
+url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash
+category: open-weights-models-you-can-audit
+category_label: Open-Weights Models You Can Audit
+tagline: Open weights under MIT (V4.1-Flash, September 2026), text and images with a context of up
+  to 1M tokens. Run the weights on your own server; deepseek.com is the hosted service.
+tags: []
+list: private-ai
+added: '2026-04-30'
+category_order: 4
+verified: '2026-12-31'
