@@ -64,7 +64,7 @@ terms of service and source when in doubt.
 - [Level 1 — On Your Device](#level-1-—-on-your-device) (9)
 - [Level 2 — On Your Server](#level-2-—-on-your-server) (9)
 - [Level 3 — Can't See, Provably](#level-3-—-can't-see-provably) (5)
-- [Level 4 — Processes, Never Stores](#level-4-—-processes-never-stores) (2)
+- [Level 4 — Processes, Never Stores](#level-4-—-processes-never-stores) (1)
 - [Open-Weights Models You Can Audit](#open-weights-models-you-can-audit) (9)
 - [Privacy Auditing Tools](#privacy-auditing-tools) (8)
 
@@ -74,8 +74,8 @@ terms of service and source when in doubt.
 
 Nothing leaves the machine — the strongest guarantee there is. The full catalog of local tools lives in [awesome-local-ai](https://github.com/BrethofAI/awesome-local-ai); these are the ones whose privacy story we checked.
 
-- **[Brethof Voice Pro](https://brethof.ai/voice/)** — 🏠 🔒 💰  
-  Voice-to-text, translation and subtitles that never leave your machine: audio, transcripts, translations and personal training data stay local. 30 transcription languages (+22 Chinese dialects), offline translation across 38, SRT/VTT subtitles, a voice keyboard, an MCP server for agents. The network sees a licence key and a version string at launch, and nothing once the update check is off and the models are on disk. *Disclosure: maintained by us.*
+- **[Brethof Voice Pro](https://brethof.com/voice/)** — 🏠 🔒 💰  
+  Live dictation, translation, transcription and subtitles whose audio and text never leave your machine; there is no cloud mode and no telemetry. What does reach the network: sign-in, a licence check (licence, machine identity and a one-way hardware hash), an update check and the model downloads you start. A paid licence works offline for 14 days after its last check.
 - **[ComfyUI](https://github.com/Comfy-Org/ComfyUI)** — 🆕 🏠 🔓 🆓  
   Image, video and audio generation on your own graphics card. GPL-3.0. Its optional partner nodes call hosted models, so leave those out to keep everything on the machine.
 - **[Handy](https://github.com/cjpais/Handy)** — 🆕 🏠 🔓 🆓  
@@ -141,8 +141,6 @@ Hosted, but the operator is locked out by cryptography, not by promise: end-to-e
 
 These services have to read your data to do their job. What earns a place here is what happens next: a written no-retention, no-training commitment; nothing stored except on your machine or under a key only you hold; and a data flow you can check.
 
-- **[Brethof Brain](https://brethof.ai/brain/)** — ☁️ 🆓 💰  
-  Memory for AI agents that processes your conversations and stores none of them on our side: our hub reads each exchange to curate it and keeps none of it. The memory itself lives on your machine (local edition), or encrypted in Germany under a passphrase only you hold (hosted) — ciphertext to everyone, us included, while locked. Processing runs on secure compute in Zurich; the model provider is bound by contract not to log, retain or train. The client is source-available: read every line and see what leaves. Disclosure: maintained by us.
 - **[Lumo (Proton)](https://lumo.proton.me)** — ☁️ 🔓 🇪🇺 🆓 💰  
   Proton's AI assistant: its Terms bar using your chats to improve the service and say content is zero-access encrypted once processed; saved chats live on your device and sync with zero-access encryption. Runs on Proton-controlled servers in the EU; the apps are open source (the backend is not). Optional web search sends a simplified query to partner APIs. Guest use needs no account.
 
