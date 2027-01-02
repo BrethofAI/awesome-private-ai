@@ -61,12 +61,12 @@ terms of service and source when in doubt.
 <!-- LIST:START -->
 ## Contents
 
-- [Level 1 — On Your Device](#level-1--on-your-device) (9)
+- [Level 1 — On Your Device](#level-1--on-your-device) (8)
 - [Level 2 — On Your Server](#level-2--on-your-server) (6)
 - [Level 3 — Can't See, Provably](#level-3--cant-see-provably) (4)
 - [Level 4 — Processes, Never Stores](#level-4--processes-never-stores) (2)
 - [Open-Weights Models You Can Audit](#open-weights-models-you-can-audit) (5)
-- [Privacy Auditing Tools](#privacy-auditing-tools) (8)
+- [Privacy Auditing Tools](#privacy-auditing-tools) (6)
 
 <!-- The list below is generated from entries/*.yaml by scripts/gen_awesome_readme.py. Edit the YAML, not this section. -->
 
@@ -74,26 +74,24 @@ terms of service and source when in doubt.
 
 Nothing leaves the machine — the strongest guarantee there is. The full catalog of local tools lives in [awesome-local-ai](https://github.com/BrethofAI/awesome-local-ai); these are the ones whose privacy story we checked.
 
-- **[Brethof Voice Pro](https://brethof.com/voice/)** — 🏠 🔒 💰  
-  Live dictation, translation, transcription and subtitles whose audio and text never leave your machine; there is no cloud mode and no telemetry. What does reach the network: sign-in, a licence check (licence, machine identity and a one-way hardware hash), an update check and the model downloads you start. A paid licence works offline for 14 days after its last check.
-- **[ComfyUI](https://github.com/Comfy-Org/ComfyUI)** — 🆕 🏠 🔓 🆓  
-  Image, video and audio generation on your own graphics card. GPL-3.0. Its optional partner nodes call hosted models, so leave those out to keep everything on the machine.
-- **[Handy](https://github.com/cjpais/Handy)** — 🆕 🏠 🔓 🆓  
-  Press a shortcut, speak, and the text appears in any app. Transcription works completely offline. MIT.
-- **[Jan](https://jan.ai)** — 🏠 🔓 🆓  
-  Open-source (Apache-2.0) desktop chat that works fully offline; conversations and logs stay on your computer unless you choose a remote API. It checks jan.ai/GitHub for updates; usage analytics are opt-in at first launch.
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — 🏠 🔓 🆓  
   The C/C++ inference engine most local tools build on, with an OpenAI-compatible server (`llama serve` / llama-server) and a built-in web UI. MIT, no account, no telemetry; the network is touched only when you pull models from Hugging Face (`-hf`, or a download you start in the web UI), connect an MCP server you added, use the installer, or turn on an option that is off by default: the web UI's "Use the Hugging Face Hub API" (model details and avatars from huggingface.co) or "Enable Discover Models" (also the llama.app catalog), or the experimental `--connect` remote access (v0.8.0), which announces the server on public WebTorrent trackers and uses Google STUN servers to open a peer-to-peer tunnel.  
   <sub>★ 141k · v1.2.0 (2026-12-16)</sub>
+- **[Jan](https://jan.ai)** — 🏠 🔓 🆓  
+  Open-source (Apache-2.0) desktop chat that works fully offline; conversations and logs stay on your computer unless you choose a remote API. It checks jan.ai/GitHub for updates; usage analytics are opt-in at first launch.
 - **[LM Studio](https://lmstudio.ai)** — 🏠 🔒 🆓  
   Desktop app for running local models (plus the newer Bionic agent app); chats and documents stay on your machine when you use local models, no account needed. Closed source (CLI, SDKs and MLX engine are MIT). It still sends update checks and model searches to LM Studio, and sells optional paid cloud models (Bionic+/Pro) — the free tier is local.
-- **[Ollama](https://ollama.com)** — 🏠 🔓 🆓  
-  Local LLM runtime, MIT, no account needed for local models. Its cloud features (cloud models, web search) are on by default — for local-only, set OLLAMA_NO_CLOUD=1 or "disable_ollama_cloud": true in ~/.ollama/server.json. The macOS/Windows app auto-downloads updates.
-- **[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)** — 🆕 🏠 🔓 🆓 iOS Android  
-  Runs language models on your phone, with no account. MIT. Chats leave the phone only through features you switch on, such as web search or a remote server; the app still contacts the network for model downloads and device rules.
+- **[ComfyUI](https://github.com/Comfy-Org/ComfyUI)** — 🆕 🏠 🔓 🆓  
+  Image, video and audio generation on your own graphics card. GPL-3.0. Its optional partner nodes call hosted models, so leave those out to keep everything on the machine.
 - **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)** — 🏠 🔓 🆓  
   Whisper speech recognition fully offline on-device, including phones. MIT.  
   <sub>★ 56.5k · v1.9.6 (2026-11-23)</sub>
+- **[Handy](https://github.com/cjpais/Handy)** — 🆕 🏠 🔓 🆓  
+  Press a shortcut, speak, and the text appears in any app. Transcription works completely offline. MIT.
+- **[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)** — 🆕 🏠 🔓 🆓 iOS Android  
+  Runs language models on your phone, with no account. MIT. Chats leave the phone only through features you switch on, such as web search or a remote server; the app still contacts the network for model downloads and device rules.
+- **[Brethof Voice Pro](https://brethof.com/voice/)** — 🏠 🔒 💰  
+  Live dictation, translation, transcription and subtitles whose audio and text never leave your machine; there is no cloud mode and no telemetry. What does reach the network: sign-in, a licence check (licence, machine identity and a one-way hardware hash), an update check and the model downloads you start. A paid licence works offline for 14 days after its last check.
 
 ## Level 2 — On Your Server
 
@@ -156,23 +154,19 @@ Closed weights = closed privacy story. Public weights let you read what the mode
 
 Verify the claims of vendors you have to use.
 
-- **[Exodus Privacy](https://exodus-privacy.eu.org)** — 🔓 🆓 🇪🇺  
-  Static analysis of Android apps' tracker libraries.
+- **[Wireshark](https://www.wireshark.org)** — 🔓 🆓  
+  Packet capture and analysis. Last-resort proof of what crosses the network.
+- **[mitmproxy](https://mitmproxy.org)** — 🔓 🆓  
+  Intercept-and-inspect HTTP/S traffic. See what an "offline" tool actually sends home.
 - **[Little Snitch](https://www.obdev.at/products/littlesnitch/)** — 🔒 💰 🆓 🍎 🐧  
   The de-facto standard for spotting what an app sends home. macOS, and since 2026 a Linux edition (eBPF component and web UI GPL-2.0, daemon free but proprietary).
 - **[LuLu](https://objective-see.org/products/lulu.html)** — 🆕 🔓 🆓 🍎  
   Free, open-source macOS firewall that asks before an unknown program connects out. GPL-3.0.
-- **[mitmproxy](https://mitmproxy.org)** — 🔓 🆓  
-  Intercept-and-inspect HTTP/S traffic. See what an "offline" tool actually sends home.
 - **[OpenSnitch](https://github.com/evilsocket/opensnitch)** — 🔓 🆓 🐧  
   Application-level firewall for Linux. Confirm a desktop AI tool isn't talking to anyone.  
   <sub>★ 14.5k · v1.8.0 (2025-12-15)</sub>
-- **[Pi-hole](https://github.com/pi-hole/pi-hole)** — 🆕 🏗️ 🔓 🆓 🐧  
-  Blocks trackers for the whole network and logs every DNS lookup, so you can see which domains an AI app asks for.
-- **[Portmaster](https://safing.io/)** — 🔓 🆓 💰 🐧  
-  Application firewall that shows and blocks every connection per app — see what your AI tools contact. Windows and Linux. Leaves the machine: signed updates and blocklist/GeoIP data download automatically, and DNS goes to Cloudflare over DoT by default (configurable). Network history and the SPN relay are paid. GPL-3.0.
-- **[Wireshark](https://www.wireshark.org)** — 🔓 🆓  
-  Packet capture and analysis. Last-resort proof of what crosses the network.
+- **[Exodus Privacy](https://exodus-privacy.eu.org)** — 🔓 🆓 🇪🇺  
+  Static analysis of Android apps' tracker libraries.
 
 <!-- LIST:END -->
 
